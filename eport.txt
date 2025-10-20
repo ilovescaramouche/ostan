@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> My Website </title>
+<style>
+          body {background-color:#ffe6f2;font-family:Arial,sans-serif;}
+    .header{ background-color:#ff69b4;  color:#fff;padding:20px;text-align: center;}
+    .categories {position:fixed;bottom:0; width:100%; background-color:#ffc0cb;padding:10px; text-align: center; }
+    .categories a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px; }
+    .categories a:hover {
+      color: #ff69b4; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>WELCOME TO MY WEBSITE!!</h1>
+  </div>
+  <div class="categories">
+    <a href="ap.html">AP</a>
+    <a href="ict.html">ICT</a>
+    <a href="personal.html">Personal</a>
+  </div>
+</body>
+</html>
